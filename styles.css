@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #05060f;
+    color: white;
+}
+
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -10;
+}
+
+.header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #00eaff;
+    z-index: 99;
+}
+
+.header nav a {
+    margin: 0 20px;
+    color: #00eaff;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.header nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+.hero {
+    padding-top: 90px;
+    padding-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.hero-title {
+    font-size: 2.7rem;
+    margin-top: 15px;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+.hero-subtitle {
+    margin-top: 5px;
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+.hero-btn {
+    margin: 25px auto 0;
+    padding: 10px 22px;
+    background: transparent;
+    border: 2px solid #00eaff;
+    color: #00eaff;
+    font-size: 1rem;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.hero-btn:hover {
+    background: #00eaff;
+    color: black;
+    box-shadow: 0 0 20px #00eaff;
+}
+
+.holo-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 0;
+    margin-bottom: -20px;
+}
+
+.holo-frame {
+    position: relative;
+    width: 260px;
+    height: 340px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #00eaff;
+    box-shadow: 0 0 20px #00eaff, 0 0 40px #00eaff;
+    background: rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    animation: float 4s ease-in-out infinite alternate;
+}
+
+.holo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(1.2) contrast(1.05);
+    opacity: 0.9;
+}
+
+.holo-scan {
+    position: absolute;
+    top: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,255,255,0) 0%, rgba(0,255,255,0.25) 50%, rgba(0,255,255,0) 100%);
+    animation: scan 2.5s linear infinite;
+}
+
+@keyframes scan {
+    0% { top: -100%; }
+    100% { top: 100%; }
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-12px); }
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #00eaff;
+}
+
+.about {
+    padding: 35px 20px;
+    max-width: 800px;
+    margin: 5px auto 0 auto;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+}
+
+.skills {
+    padding: 60px 20px;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.skills-grid span {
+    padding: 10px 18px;
+    border: 1px solid #00eaff;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    transition: .3s;
+}
+
+.skills-grid span:hover {
+    background: #00eaff;
+    color: black;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+.projects-section {
+    padding: 60px 20px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.project-card {
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid #00eaff;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 25px #00eaff;
+}
+
+.project-card .tech-list span {
+    display: inline-block;
+    background: #00eaff;
+    color: black;
+    padding: 4px 10px;
+    border-radius: 5px;
+    margin: 3px;
+    font-size: 0.75rem;
+}
+
+.repo-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #00eaff;
+    color: black;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.repo-btn:hover {
+    background: white;
+}
+
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact-links a {
+    margin: 10px;
+    color: #00eaff;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.contact-links a:hover {
+    color: white;
+    text-shadow: 0 0 10px #00eaff;
+}
