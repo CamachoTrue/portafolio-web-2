@@ -18,11 +18,20 @@ function renderProjects(projects) {
     const container = document.getElementById("projects-container");
     container.innerHTML = projects.map(p => `
         <div class="project-card" data-aos="zoom-in">
+
+            ${p.images && p.images.length > 0 ? 
+                `<img src="${p.images[0]}" class="project-img">`
+                :
+                `<div class="no-img"></div>`
+            }
+
             <h3>${p.title}</h3>
             <p>${p.description}</p>
+
             <div class="tech-list">
                 ${p.technologies.map(t => `<span>${t}</span>`).join("")}
             </div>
+
             <a href="${p.repository}" target="_blank" class="repo-btn">Repositorio</a>
         </div>
     `).join("");

@@ -193,6 +193,24 @@ section h2 {
     box-shadow: 0 0 25px #00eaff;
 }
 
+.project-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 0 12px #00eaff55;
+}
+
+.no-img {
+    width: 100%;
+    height: 150px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border: 1px dashed #00eaff55;
+}
+
 .project-card .tech-list span {
     display: inline-block;
     background: #00eaff;
