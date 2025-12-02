@@ -1,3 +1,19 @@
+:root {
+    --bg-color: #05060f;
+    --text-color: #ffffff;
+    --accent: #00eaff;
+    --accent-soft: #00eaff55;
+    --card-bg: rgba(255,255,255,0.05);
+    --blur: 10px;
+    --radius-small: 6px;
+    --radius-medium: 10px;
+    --radius-large: 12px;
+    --radius-xl: 20px;
+    --transition: .3s;
+    --shadow-strong: 0 0 40px var(--accent);
+    --shadow-medium: 0 0 20px var(--accent);
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -6,8 +22,8 @@
 }
 
 body {
-    background: #05060f;
-    color: white;
+    background: var(--bg-color);
+    color: var(--text-color);
 }
 
 #particles-js {
@@ -24,22 +40,22 @@ body {
     display: flex;
     justify-content: center;
     padding: 15px 0;
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid #00eaff;
+    backdrop-filter: blur(var(--blur));
+    border-bottom: 1px solid var(--accent);
     z-index: 99;
 }
 
 .header nav a {
     margin: 0 20px;
-    color: #00eaff;
+    color: var(--accent);
     font-size: 1rem;
     text-decoration: none;
-    transition: .3s;
+    transition: var(--transition);
 }
 
 .header nav a:hover {
     color: white;
-    text-shadow: 0 0 10px #00eaff;
+    text-shadow: 0 0 10px var(--accent);
 }
 
 .hero {
@@ -54,7 +70,7 @@ body {
 .hero-title {
     font-size: 2.7rem;
     margin-top: 15px;
-    text-shadow: 0 0 10px #00eaff;
+    text-shadow: 0 0 10px var(--accent);
 }
 
 .hero-subtitle {
@@ -67,17 +83,17 @@ body {
     margin: 25px auto 0;
     padding: 10px 22px;
     background: transparent;
-    border: 2px solid #00eaff;
-    color: #00eaff;
+    border: 2px solid var(--accent);
+    color: var(--accent);
     font-size: 1rem;
-    border-radius: 8px;
-    transition: .3s;
+    border-radius: var(--radius-medium);
+    transition: var(--transition);
 }
 
 .hero-btn:hover {
-    background: #00eaff;
+    background: var(--accent);
     color: black;
-    box-shadow: 0 0 20px #00eaff;
+    box-shadow: 0 0 20px var(--accent);
 }
 
 .holo-container {
@@ -92,9 +108,9 @@ body {
     width: 260px;
     height: 340px;
     padding: 10px;
-    border-radius: 20px;
-    border: 2px solid #00eaff;
-    box-shadow: 0 0 20px #00eaff, 0 0 40px #00eaff;
+    border-radius: var(--radius-xl);
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 20px var(--accent), var(--shadow-strong);
     background: rgba(0, 0, 0, 0.3);
     overflow: hidden;
     animation: float 4s ease-in-out infinite alternate;
@@ -131,16 +147,16 @@ section h2 {
     text-align: center;
     margin-bottom: 20px;
     font-size: 2rem;
-    color: #00eaff;
+    color: var(--accent);
 }
 
 .about {
     padding: 35px 20px;
     max-width: 800px;
     margin: 5px auto 0 auto;
-    background: rgba(255,255,255,0.05);
-    border-radius: 12px;
-    backdrop-filter: blur(10px);
+    background: var(--card-bg);
+    border-radius: var(--radius-large);
+    backdrop-filter: blur(var(--blur));
 }
 
 .skills {
@@ -156,16 +172,16 @@ section h2 {
 
 .skills-grid span {
     padding: 10px 18px;
-    border: 1px solid #00eaff;
-    border-radius: 10px;
+    border: 1px solid var(--accent);
+    border-radius: var(--radius-medium);
     font-size: 0.9rem;
-    transition: .3s;
+    transition: var(--transition);
 }
 
 .skills-grid span:hover {
-    background: #00eaff;
+    background: var(--accent);
     color: black;
-    box-shadow: 0 0 15px #00eaff;
+    box-shadow: 0 0 15px var(--accent);
 }
 
 .projects-section {
@@ -181,42 +197,42 @@ section h2 {
 
 .project-card {
     padding: 20px;
-    background: rgba(255,255,255,0.05);
-    border: 1px solid #00eaff;
-    border-radius: 12px;
-    backdrop-filter: blur(10px);
-    transition: .3s;
+    background: var(--card-bg);
+    border: 1px solid var(--accent);
+    border-radius: var(--radius-large);
+    backdrop-filter: blur(var(--blur));
+    transition: var(--transition);
 }
 
 .project-card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 0 25px #00eaff;
+    box-shadow: 0 0 25px var(--accent);
 }
 
 .project-img {
     width: 100%;
     height: 150px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: var(--radius-medium);
     margin-bottom: 12px;
-    box-shadow: 0 0 12px #00eaff55;
+    box-shadow: 0 0 12px var(--accent-soft);
 }
 
 .no-img {
     width: 100%;
     height: 150px;
     background: rgba(255,255,255,0.04);
-    border-radius: 10px;
+    border-radius: var(--radius-medium);
     margin-bottom: 12px;
-    border: 1px dashed #00eaff55;
+    border: 1px dashed var(--accent-soft);
 }
 
 .project-card .tech-list span {
     display: inline-block;
-    background: #00eaff;
+    background: var(--accent);
     color: black;
     padding: 4px 10px;
-    border-radius: 5px;
+    border-radius: var(--radius-small);
     margin: 3px;
     font-size: 0.75rem;
 }
@@ -225,12 +241,12 @@ section h2 {
     display: inline-block;
     margin-top: 10px;
     padding: 8px 15px;
-    background: #00eaff;
+    background: var(--accent);
     color: black;
-    border-radius: 6px;
+    border-radius: var(--radius-small);
     text-decoration: none;
     font-weight: bold;
-    transition: .3s;
+    transition: var(--transition);
 }
 
 .repo-btn:hover {
@@ -244,13 +260,13 @@ section h2 {
 
 .contact-links a {
     margin: 10px;
-    color: #00eaff;
+    color: var(--accent);
     font-size: 1.2rem;
     text-decoration: none;
-    transition: .3s;
+    transition: var(--transition);
 }
 
 .contact-links a:hover {
     color: white;
-    text-shadow: 0 0 10px #00eaff;
+    text-shadow: 0 0 10px var(--accent);
 }
